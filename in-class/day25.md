@@ -1,36 +1,31 @@
 ---
-title: "Sociotechnical Systems // Studio Day"
+title: "Final Project Studio Day"
 toc_sticky: true
 toc_data:
   - title: Today
     link: in-class/day25/#today
   - title: For Next Time
     link: in-class/day25/#for-next-time
-  - title: Sociotechnical Systems
-    link: in-class/day25/#sociotechnical-systems
   - title: Final Project Studio 
     link: in-class/day25/#final-project-studio
 ---
 
-# WORK IN PROGRESS! CHECK BACK FOR UPDATES!
-
-
 ## Today
-* Sociotechnical Systems
 * Final Project Studio
 
 ## For Next Time
-* Work on your [Final Project](../assignments/final_project.md)
-  * Milestone 2 is due today **Monday December 8th at 7PM**
-  * The Final Project will be due **Tuesday December 16th at 7PM**
-    * Feel free to invite folks to our final event!
-* Work on your [Broader Impacts Phase 3](../assignments/broader_impacts.md), due on **Friday December 12th at 7PM**
-* Please fill out your [YOGA Part 2](../assignments/class_yoga.md) by **December Friday 19th at 3PM** (end of the finals period)
+* Final Project [Milestone 2](https://canvas.olin.edu/courses/1070/assignments/20105) is due **TODAY at 7PM** 
+  * The [Project Showcase](https://canvas.olin.edu/courses/1070/assignments/20100) (final event) will be **Tuesday December 15th 8-11AM**
+  * The [Final Project](https://canvas.olin.edu/courses/1070/assignments/20111) will be due **Tuesday December 15th at 7PM**
+* Work on the [Broader Impacts Phase 3](../assignments/broader_impacts.md), due on **Friday December 11th at 7PM**
+* Please fill out your [YOGA Part 2](../assignments/class_yoga.md) by **December Friday 18th at 3PM** (end of the finals period)
 * Any outstanding work is welcome to be submitted; talk to an instructor if you have questions/concerns.
-* Consider whether there is [feedback you'd like to share about the class](https://forms.gle/giCwA1pkr4y3e4T37)
-  * I'd also appreciate if you filled out the official course survey from the Registrar's Office -- the results will be available to me and to anyone teaching CompRobo in the future, and it will help me be more effective in other classes as well. Thank you!
+* Please fill in the course evaluations!
 
-## Sociotechnical Systems
+## Final Project Studio
+Please meet with at least one member of the teaching team today to check-in about projects and final goal setting.
+
+<!-- ## Sociotechnical Systems
 _Sociotechnical systems_ are built with considerations towards and requirements set by hardware, software, and social structures. Robots as deployed in our industries, communities, and homes are sociotechnical systems. Today, we'll consider social requirements placed on and impacts of robots deployed at industrial scales. 
 
 In small groups:
@@ -50,6 +45,6 @@ Some of the following articles may be of interest to expand on our conversation 
    * [Automation or bust: the key to surviving in vertical farming](https://www.rootedrobotics.com/post/automation-or-bust-the-key-to-surviving-in-vertical-farming)
    * [How many jobs do robots really replace?](https://news.mit.edu/2020/how-many-jobs-robots-replace-0504)
    * [Robots help some firms, even while workers across industries struggle](https://news.mit.edu/2020/robots-help-firms-workers-struggle-0505)
-   * [Robots, Growth, and Inequality](https://www.imf.org/external/pubs/ft/fandd/2016/09/berg.htm)
+   * [Robots, Growth, and Inequality](https://www.imf.org/external/pubs/ft/fandd/2016/09/berg.htm) -->
 
  

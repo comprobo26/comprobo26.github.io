@@ -1,5 +1,5 @@
 ---
-title: "Studio Day"
+title: "Final Project Studio Day"
 toc_sticky: true
 toc_data:
   - title: Today
@@ -10,18 +10,17 @@ toc_data:
     link: in-class/day26/#final-project-studio
 ---
 
-# WORK IN PROGRESS! CHECK BACK FOR UPDATES!
-
-
 ## Today
 * Final Project Studio
 
 ## For Next Time
-* Work on your [Final Project](../assignments/final_project.md)
-  * The Final Project will be due **Tuesday December 16th at 7PM**
-    * Feel free to invite folks to our final event!
-* Turn in your [Broader Impacts Phase 3](../assignments/broader_impacts.md), due on **Friday December 12th at 7PM**
-* Please fill out your [YOGA Part 2](../assignments/class_yoga.md) by **December Thursday 19th at 3PM** (end of the finals period)
+* Please work on your final projects!
+  * The [Project Showcase](https://canvas.olin.edu/courses/1070/assignments/20100) (final event) will be **Tuesday December 15th 8-11AM**
+  * The [Final Project](https://canvas.olin.edu/courses/1070/assignments/20111) will be due **Tuesday December 15th at 7PM**
+* Work on the [Broader Impacts Phase 3](../assignments/broader_impacts.md), due **TOMORROW Friday December 11th at 7PM**
+* Please fill out your [YOGA Part 2](../assignments/class_yoga.md) by **December Friday 18th at 3PM** (end of the finals period)
 * Any outstanding work is welcome to be submitted; talk to an instructor if you have questions/concerns.
-* Consider whether there is [feedback you'd like to share about the class](https://forms.gle/giCwA1pkr4y3e4T37)
-  * I'd also appreciate if you filled out the official course survey from the Registrar's Office -- the results will be available to me and to anyone teaching CompRobo in the future, and it will help me be more effective in other classes as well. Thank you!
+* Please fill in the course evaluations!
+
+## Final Project Studio
+Please meet with at least one member of the teaching team to discuss your plans going into the final stretch of this project. Please let the team know if your group has any special requests for the finals period (a particular set-up, space, etc.).

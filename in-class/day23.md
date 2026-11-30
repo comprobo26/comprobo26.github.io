@@ -17,8 +17,7 @@ toc_data:
 * Final Project Studio
 
 ## For Next Time
-* Final Project [Milestone 1](https://canvas.olin.edu/courses/1070/assignments/20104) will be due **Sunday November 22nd at 7PM**
-  * [Milestone 2](https://canvas.olin.edu/courses/1070/assignments/20105) will be due **Monday December 7th at 7PM** 
+* Final Project [Milestone 2](https://canvas.olin.edu/courses/1070/assignments/20105) will be due **Monday December 7th at 7PM** 
   * The [Project Showcase](https://canvas.olin.edu/courses/1070/assignments/20100) (final event) will be **Tuesday December 15th 8-11AM**
   * The [Final Project](https://canvas.olin.edu/courses/1070/assignments/20111) will be due **Tuesday December 15th at 7PM**
 * Work on the [Broader Impacts Phase 3](../assignments/broader_impacts.md), due on **Friday December 11th at 7PM**

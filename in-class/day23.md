@@ -40,8 +40,9 @@ With our pre-conceived notions identified, we're going to do a brief investigati
 * Wellness
 * Logistics
 * Transportation
+* Other (if your group has something they really want to discuss not on this list!)
 
-With your group, take about 15 minutes to find a few articles online to review (you might try to find references from consulting groups like McKinsey, market reports, or news pieces). Please look for specific examples of robotic automation (you might want to find one or two companies and read their portfolios). Develop a ~5 minute summary and interpretation of what you find to share. Attend to the following:
+With your group, take about 15 minutes to find a few articles online to review (you might try to find references from consulting groups like McKinsey, market reports, or news pieces). Please look for specific examples of robotic automation (you might want to find one or two companies and read their portfolios). Develop an ~5 minute summary and interpretation of what you find to share. Attend to the following:
 1. What is the labor being automated, and how does the automation work?
 2. What motivates the use of automation in this industry?
 3. What trends have occurred in the labor force and economics of this industry?

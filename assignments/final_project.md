@@ -106,12 +106,30 @@ Project Milestone 2 will be due Monday 12/07. Submit on [Canvas](https://canvas.
 
 ## Final Event Demo (Due Tuesday 12/15 from 8-11AM)
 
-On **Tuesday, December 15th from 8-11am**, we will have our final event.  You should prepare a ~12 minute demonstration (live or recorded) of your final project, and set of slides that highlight:
-* What you worked on
-* What you learned
-* Your portfolio website
+> Updated on 11/02/2026 to reflect changed format
+On **Tuesday, December 15th from 9-11am**, we will have our final event.  You should prepare to present in an exposition-style format; each group will have 45 minutes to participate as presenters, and 45 minutes to participate as part of an audience.
 
-Members of the Olin community may be in-class to check out the demos, so keep a technical lay-audience in mind! You can submit your final demo to [Canvas](https://canvas.olin.edu/courses/1070/assignments/20100).
+For the exposition format, you may prepare any artifact(s) that demonstrate your project and your learning. This could include:
+* A poster
+* A slide deck (printed or playing on a computer)
+* Live demonstration
+* Videos and pictures
+* A laptop with your website running and interactive
+* Pamphlet explainers or tutorials
+* Feel free to get creative here!
+
+All groups should prep a table flyer that represents the project; it should include:
+* Project Title and Team
+* Project Topic: What you worked on (technical topics, applications topics)
+* Project Motivation: Why you decided to work on this project
+* Project Outcomes: What you learned, what you accomplished
+* Project Takeaways: What you will carry with you into future work
+
+For your convenience [a template is provided for you to be printed on legal paper](https://docs.google.com/presentation/d/1vLCXtlWGk40JDQtZ50bQNfjXTUPenwzreMZQcvGo7GU/edit?usp=sharing). Note: Please copy the template into your own document before editing!!
+
+You will be presenting to an audience of peers, faculty, and community members (other students, staff, and potentially alumni). You should prepare your materials in such a way that will be understandable to a lay-audience, while still communicating specific technical aspects of your work.
+
+Any artifacts you create + pictures of your exposition setup, should be submitted to [Canvas](https://canvas.olin.edu/courses/1070/assignments/20100).
 
 
 ## Final Submission (Due Tuesday 12/15 at 7PM)
